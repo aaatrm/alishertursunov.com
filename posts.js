@@ -1,6 +1,18 @@
 // Add new posts here. Copy a post object, add a comma between posts, and save.
 // Newest dates appear first. Use a unique slug and the YYYY-MM-DD date format.
 window.BLOG_POSTS = [
+{
+  slug: 'post-of-day3',
+  title: 'Post',
+  date: '2026-12-01',
+  category: 'Post',
+  excerpt: 'Time does not necessarily take away pain; sometimes, it changes who we become.',
+  content: [
+    '"Time does heal, but not necessarily by taking the pain away. The pain does not disappear, nor do you simply become numb to it. Instead, something much more complex happens: you gradually learn to coexist with it. Over time, pain becomes intertwined with your identity, shaping the way you perceive yourself and the world around you. You become so accustomed to its presence that it is difficult to imagine who you might have been without it.',
+    'Perhaps the most difficult part is that you can never truly determine whether this transformation is for the better or worse. You have never experienced the alternative. You only know the person you have become through the experience of pain."',
+    'Alisher Tursunov'
+  ]
+},
  {
   slug: 'post-of-day2',
   title: 'Philosophical Quote',
@@ -13,16 +25,6 @@ window.BLOG_POSTS = [
 'It might give it to me, only to take it away. ',
 'It might never give it to me, yet keep me wishing for it." ',
 'Alisher Tursunov'
-  ]
-},
-        {
-  slug: 'post-of-day1',
-  title: 'Philosophical Quote',
-  date: '2026-11-16',
-  category: 'Quotes',
-  excerpt: 'A short preview shown on the homepage.',
-  content: [
-    'I was most afraid of losing you, but then I realized that I could never truly lose you. - Alisher Tursunov'
   ]
 },
   {
