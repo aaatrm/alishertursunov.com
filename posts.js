@@ -11,7 +11,7 @@ window.BLOG_POSTS = [
     '"Here I learned to love, ',
     'Here I learned to live, ',
     'Here I learned to learn." ',
-    'Alisher Tursunov'
+    'Endspiel'
   ]
 },
 {
