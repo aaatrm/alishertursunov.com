@@ -2,6 +2,19 @@
 // Newest dates appear first. Use a unique slug and the YYYY-MM-DD date format.
 window.BLOG_POSTS = [
 {
+  slug: 'post-of-day6',
+  title: 'Philosophical Quote',
+  date: '2026-12-06',
+  category: 'Quotes',
+  excerpt: 'A short preview shown on the homepage.',
+  content: [
+    '"Here I learned to love, ',
+    'Here I learned to live, ',
+    'Here I learned to learn." ',
+    'Alisher Tursunov'
+  ]
+},
+{
   slug: 'post-of-day3',
   title: 'Post',
   date: '2026-12-01',
